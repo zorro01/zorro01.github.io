@@ -61,19 +61,29 @@ section { scroll-margin-top: 68px; }
 .skills-layout h3 { margin: 0 0 .75rem; font-size: 1.05rem; }
 .skills-layout p { margin: 0; color: var(--muted); }
 
+#security { background: var(--dark); color: #fff; }
 .security-layout { display: grid; grid-template-columns: minmax(0, 1fr) 470px; gap: 4rem; align-items: start; }
-.security-copy .lead { max-width: 630px; margin: 0 0 2rem; font-size: 1.35rem; line-height: 1.45; }
+#security .section-heading h2 { color: #fff; }
+.security-copy .lead { max-width: 630px; margin: 0 0 2rem; font-size: 1.35rem; line-height: 1.45; color: #eef2f7; }
 .security-list div { display: grid; grid-template-columns: 120px 1fr; gap: 1rem; padding: 1.1rem 0; }
+#security .security-list dt { color: #fff; }
 .security-list dt { font-weight: 800; }
+#security .security-list dd { color: #b9c4d1; }
 .security-list dd { margin: 0; color: var(--muted); }
 .thesis-summary { padding: 0 0 0 1.5rem; }
 .thesis-label { margin: 0 0 .5rem; color: var(--accent); font-size: .78rem; font-weight: 800; }
 .thesis-summary h3 { margin: 0 0 .9rem; font-size: 1.25rem; }
+#security .thesis-summary h3 { color: #fff; }
+#security .thesis-summary p { color: #b9c4d1; }
 .thesis-summary p { color: var(--muted); }
 .text-link { color: var(--accent); font-weight: 800; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .text-link:hover { color: var(--accent-hover); }
-.tryhackme-row { margin-top: 3rem; display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding: 1.25rem 0; }
+#security .thesis-label, #security .tryhackme-label { color: #72aef0; }
+.tryhackme-row { margin-top: 3rem; display: grid; grid-template-columns: 180px 1fr; align-items: center; gap: 2rem; padding: 1.25rem 0; }
 .tryhackme-row p { margin: 0; }
+.tryhackme-badge { display: block; }
+.tryhackme-badge img { display: block; width: 180px; max-width: 100%; height: auto; }
+.tryhackme-label { color: var(--accent); font-size: .78rem; font-weight: 800; }
 
 .experience-role { display: grid; grid-template-columns: 280px 1fr; gap: 3rem; padding: 2.5rem 0; }
 .experience-role header h3 { margin: .15rem 0 .25rem; font-size: 1.35rem; }
@@ -125,7 +135,8 @@ section { scroll-margin-top: 68px; }
   .about-layout img { width: 100%; height: 260px; }
   .skills-layout { grid-template-columns: 1fr; }
   .security-list div { grid-template-columns: 1fr; gap: .25rem; }
-  .tryhackme-row { align-items: flex-start; flex-direction: column; }
+  .tryhackme-row { grid-template-columns: 1fr; align-items: flex-start; }
+  .tryhackme-badge img { width: 220px; }
 }
 
 @media print {
