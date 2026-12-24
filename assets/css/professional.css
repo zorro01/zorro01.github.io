@@ -52,7 +52,7 @@ section { scroll-margin-top: 68px; }
 .section-heading h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.05; letter-spacing: -.035em; }
 
 .about-layout { display: grid; grid-template-columns: 220px minmax(0, 760px); gap: 3.5rem; align-items: start; }
-.about-layout img { width: 220px; height: 280px; object-fit: cover; object-position: 50% 38%; border: 1px solid var(--line); filter: grayscale(100%); }
+.about-layout img { width: 220px; height: 280px; object-fit: cover; object-position: 50% 42%; border: 1px solid var(--line); }
 .summary-copy { max-width: 760px; }
 .summary-copy p { margin: 0 0 1.2rem; font-size: 1.12rem; }
 .summary-copy p:first-child { font-size: 1.35rem; line-height: 1.5; }
