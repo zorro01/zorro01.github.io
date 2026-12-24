@@ -82,6 +82,15 @@ section { scroll-margin-top: 68px; }
 .tags { display: flex; flex-wrap: wrap; gap: .45rem; }
 .tag { border: 1px solid #dce6f3; background: #f8fafc; border-radius: 999px; padding: .35rem .65rem; color: #40516a; font-size: .78rem; font-weight: 700; }
 
+.tryhackme-card { display: flex; align-items: center; gap: 2rem; margin-top: 1.5rem; padding: 1.5rem; border-radius: 12px; background: var(--navy); color: #fff; }
+.tryhackme-badge { display: block; flex: 0 1 360px; }
+.tryhackme-badge img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.tryhackme-card .kicker { color: var(--cyan); }
+.tryhackme-card h3 { margin: .25rem 0; color: #fff; font-size: 1.35rem; }
+.tryhackme-card p { margin: .4rem 0 .8rem; color: #b9c8dc; }
+.tryhackme-link { color: var(--cyan); font-weight: 800; text-decoration: none; }
+.tryhackme-link:hover { text-decoration: underline; }
+
 .timeline { position: relative; }
 .role { display: grid; grid-template-columns: 220px 1fr; gap: 2rem; padding: 2rem 0; border-top: 1px solid var(--line); }
 .role:first-child { border-top: 0; padding-top: 0; }
@@ -124,6 +133,8 @@ section { scroll-margin-top: 68px; }
   .impact-grid { grid-template-columns: repeat(2, 1fr); }
   .role { grid-template-columns: 1fr; gap: .4rem; }
   .contact-inner { grid-template-columns: 1fr; }
+  .tryhackme-card { align-items: flex-start; flex-direction: column; gap: 1.2rem; }
+  .tryhackme-badge { flex: auto; width: min(100%, 360px); }
 }
 
 @media (max-width: 520px) {
