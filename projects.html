@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Absar Ahsan</title>
+  <meta name="description" content="Independent engineering projects by Absar Ahsan: Cust360Graph, LifeSync, and System Diagnoser.">
+  <link rel="stylesheet" href="assets/css/professional.css">
+</head>
+<body class="project-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="index.html">Absar Ahsan</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#security">Security</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="project-hero">
+      <div class="container project-hero-inner">
+        <div>
+          <a class="project-back" href="index.html">← Portfolio</a>
+          <h1>Independent projects</h1>
+          <p>Three product directions built around structured information, analytical intelligence, and practical software systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container project-intro">
+        <h2>Project overview</h2>
+        <p>These projects reflect an interest in transforming fragmented information into reliable records, interpretable insights, and useful operational tools.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container projects-list">
+        <article class="project-entry">
+          <header>
+            <p class="project-kicker">Enterprise data intelligence</p>
+            <h2>Cust360Graph</h2>
+          </header>
+          <div>
+            <h3>Intelligent Master Data Management platform</h3>
+            <p>Cust360Graph is a metadata-driven Python platform designed to consolidate inconsistent customer records from multiple systems into reliable golden records. It is intended for financial services and reusable across different datasets and business domains.</p>
+
+            <h3>Core problem</h3>
+            <p>Customer information is often fragmented across banking, loan, credit card, onboarding, CRM, payment, and KYC systems. Duplicate records may contain different names, addresses, identifiers, and contact details.</p>
+
+            <h3>Processing architecture</h3>
+            <div class="project-architecture">
+              <div><strong>Ingestion</strong><span>Load source datasets</span></div>
+              <div><strong>Mapping</strong><span>Apply metadata mappings</span></div>
+              <div><strong>Standardisation</strong><span>Clean and normalise attributes</span></div>
+              <div><strong>Matching</strong><span>Resolve exact and fuzzy matches</span></div>
+              <div><strong>Clustering</strong><span>Group matching entities</span></div>
+              <div><strong>Golden record</strong><span>Consolidate customer data</span></div>
+              <div><strong>Survivorship</strong><span>Apply attribute rules</span></div>
+              <div><strong>Quality</strong><span>Score and publish output</span></div>
+            </div>
+
+            <h3>Entity resolution</h3>
+            <p>The matching engine will support exact matching, fuzzy matching, phonetic comparison, partial string matching, and configurable weighted similarity scoring.</p>
+
+            <h3>Major components</h3>
+            <ul>
+              <li>Data ingestion and source-to-target mapping.</li>
+              <li>Metadata, cleansing, matching, clustering, and survivorship engines.</li>
+              <li>Golden-record creation and data-quality scoring.</li>
+              <li>Audit history and configurable processing decisions.</li>
+            </ul>
+
+            <h3>Implementation direction</h3>
+            <dl class="tech-list">
+              <div><dt>Language</dt><dd>Python</dd></div>
+              <div><dt>Processing</dt><dd>Pandas or Polars</dd></div>
+              <div><dt>Matching</dt><dd>RapidFuzz</dd></div>
+              <div><dt>Graph</dt><dd>NetworkX</dd></div>
+              <div><dt>Configuration</dt><dd>YAML or JSON</dd></div>
+              <div><dt>Storage</dt><dd>SQLite or DuckDB</dd></div>
+              <div><dt>API</dt><dd>FastAPI</dd></div>
+              <div><dt>Interface</dt><dd>Streamlit</dd></div>
+            </dl>
+
+            <h3>Validation</h3>
+            <p>Evaluation can use synthetic datasets with known relationships, measuring precision, recall, false-positive rate, processing time, memory consumption, and scalability.</p>
+          </div>
+        </article>
+
+        <article class="project-entry">
+          <header>
+            <p class="project-kicker">Human intelligence and analytics</p>
+            <h2>LifeSync</h2>
+          </header>
+          <div>
+            <h3>Human Life Modelling and Compatibility Intelligence Platform</h3>
+            <p>LifeSync is a conceptual platform that represents an individual's life as structured, measurable dimensions. It explores patterns, similarities, differences, and compatibility through analytical intelligence rather than superficial profile matching.</p>
+
+            <h3>Life dimensions</h3>
+            <ul>
+              <li>Personal interests, preferences, and personality.</li>
+              <li>Career, education, ambitions, and goals.</li>
+              <li>Daily routines, lifestyle, habits, and activities.</li>
+              <li>Learning interests and communication preferences.</li>
+              <li>Relationship expectations, values, and social needs.</li>
+            </ul>
+
+            <h3>Architecture</h3>
+            <div class="project-architecture">
+              <div><strong>Collection</strong><span>Structured individual data</span></div>
+              <div><strong>Modelling</strong><span>Life-dimension representation</span></div>
+              <div><strong>Analysis</strong><span>Patterns and differences</span></div>
+              <div><strong>Insight</strong><span>Explainable compatibility</span></div>
+            </div>
+
+            <h3>Potential capabilities</h3>
+            <ul>
+              <li>Structured personal profiles and routine modelling.</li>
+              <li>Preference analysis and goal alignment.</li>
+              <li>Two-person similarity and difference analysis.</li>
+              <li>Interpretable insights for lifestyle and relationship compatibility.</li>
+            </ul>
+
+            <h3>Design consideration</h3>
+            <p>Compatibility should not be presented as an objective prediction of relationship success. The platform should distinguish shared interests, values, complementary characteristics, lifestyle alignment, and disagreement areas, with transparent scoring and consent-based privacy controls.</p>
+          </div>
+        </article>
+
+        <article class="project-entry">
+          <header>
+            <p class="project-kicker">System intelligence and automation</p>
+            <h2>System Diagnoser</h2>
+          </header>
+          <div>
+            <h3>Automated system diagnostics and monitoring</h3>
+            <p>System Diagnoser is a Python-based utility for collecting, analysing, and displaying system information through a web dashboard. It aims to centralise hardware, operating system, software, firmware, and diagnostic visibility.</p>
+
+            <h3>Core modules</h3>
+            <ul>
+              <li>System specifications and operating-system information.</li>
+              <li>CPU, memory, storage, firmware, and hardware monitoring.</li>
+              <li>Software inventory, driver checks, system logs, and bug identification.</li>
+              <li>Static code analysis and application health reporting.</li>
+              <li>Diagnostic report generation and historical tracking.</li>
+            </ul>
+
+            <h3>Architecture</h3>
+            <div class="project-architecture">
+              <div><strong>Local system</strong><span>Hardware and operating system</span></div>
+              <div><strong>Collector</strong><span>System and diagnostic APIs</span></div>
+              <div><strong>Analysis</strong><span>Health and static checks</span></div>
+              <div><strong>Dashboard</strong><span>Results and reports</span></div>
+            </div>
+
+            <h3>Possible stack</h3>
+            <dl class="tech-list">
+              <div><dt>Language</dt><dd>Python</dd></div>
+              <div><dt>Collection</dt><dd>psutil and platform APIs</dd></div>
+              <div><dt>Analysis</dt><dd>Pylint, Ruff, Bandit</dd></div>
+              <div><dt>Backend</dt><dd>FastAPI</dd></div>
+              <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript</dd></div>
+              <div><dt>Dashboard</dt><dd>Streamlit</dd></div>
+              <div><dt>Storage</dt><dd>SQLite</dd></div>
+            </dl>
+
+            <h3>Long-term vision</h3>
+            <p>A desktop diagnostic application with a unified view of configuration, performance, system logs, firmware, drivers, and potential issues.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading"><h2>Project comparison</h2></div>
+        <div class="comparison">
+          <table>
+            <thead><tr><th>Dimension</th><th>Cust360Graph</th><th>LifeSync</th><th>System Diagnoser</th></tr></thead>
+            <tbody>
+              <tr><td>Primary domain</td><td>Financial services / MDM</td><td>Human life modelling</td><td>System diagnostics</td></tr>
+              <tr><td>Main problem</td><td>Duplicate and fragmented data</td><td>Understanding life and compatibility</td><td>Lack of unified diagnostics</td></tr>
+              <tr><td>Core technology</td><td>Python and matching algorithms</td><td>Data modelling and analytics</td><td>Python and system APIs</td></tr>
+              <tr><td>Primary users</td><td>Banks and financial institutions</td><td>Individuals</td><td>Desktop computer users</td></tr>
+              <tr><td>Complexity</td><td>High</td><td>Conceptually high</td><td>Moderate</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-rule">
+      <div class="container">
+        <div class="section-heading"><h2>Common engineering philosophy</h2></div>
+        <div class="common-flow">
+          <div><strong>Collect</strong><p>Bring fragmented information sources together.</p></div>
+          <div><strong>Structure</strong><p>Organise information into meaningful models.</p></div>
+          <div><strong>Analyse</strong><p>Identify patterns, relationships, and anomalies.</p></div>
+          <div><strong>Generate insight</strong><p>Produce useful, actionable outputs.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><span id="year"></span> · Absar Ahsan</div></footer>
+  <script src="assets/js/professional.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
