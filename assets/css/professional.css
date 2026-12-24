@@ -196,3 +196,7 @@ section { scroll-margin-top: 68px; }
   .tech-list div { grid-template-columns: 1fr; gap: .15rem; }
   .project-architecture, .common-flow { grid-template-columns: 1fr; }
 }
+
+/* Consistent text alignment */
+p, li, dd, th, td { text-align: justify; }
+.comparison th, .comparison td { text-align: justify; }
